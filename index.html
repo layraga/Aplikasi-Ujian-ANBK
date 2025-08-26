@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujian ANBK Kelas 5 SD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-animation"></div>
+
+    <div class="container welcome-container" id="name-input-page">
+        <div class="header">
+            <i class="fas fa-graduation-cap header-icon"></i>
+            <h1 class="welcome-title">Selamat Datang di Ujian ANBK</h1>
+            <p class="welcome-subtitle">Aplikasi Ujian Berbasis Komputer</p>
+        </div>
+        
+        <div class="welcome-card">
+            <h2 class="card-title">Siap Menguji Kemampuanmu?</h2>
+            <p class="card-text">Ayo, buktikan seberapa hebat kamu dalam literasi dan numerasi!</p>
+            <div class="input-group">
+                <i class="fas fa-user input-icon"></i>
+                <input type="text" id="username" placeholder="Masukkan Nama Anda">
+            </div>
+            <button id="start-btn" class="start-btn">
+                Mulai Ujian
+                <i class="fas fa-play-circle start-icon"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="container quiz-container" id="quiz-page" style="display:none;">
+        <div class="header-info">
+            <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <span id="display-username">Nama Pengguna</span>
+            </div>
+            <div class="timer-info">
+                <i class="fas fa-clock"></i>
+                <span id="timer">00:00</span>
+            </div>
+        </div>
+        <div id="question-box" class="question-box">
+            <div class="question-number-box">
+                <span id="question-count">Soal 1/50</span>
+            </div>
+            <p id="question-text" class="question-text">Soal akan muncul di sini.</p>
+            <div id="options-container" class="options-container">
+                </div>
+        </div>
+        <div class="quiz-footer">
+            <div class="navigation-buttons">
+                <button id="prev-btn" class="nav-btn" disabled><i class="fas fa-arrow-left"></i> Kembali</button>
+                <button id="next-btn" class="nav-btn">Lanjut <i class="fas fa-arrow-right"></i></button>
+            </div>
+            <button id="submit-btn" class="submit-btn">Selesai Ujian</button>
+        </div>
+        <div id="question-nav-panel" class="question-nav-panel">
+            </div>
+    </div>
+
+    <div class="container result-container" id="result-page" style="display:none;">
+        <h2 class="result-title">Hasil Ujian Anda</h2>
+        <div class="summary-card">
+            <p class="summary-text">Peserta: <strong id="result-username">Nama Pengguna</strong></p>
+            <p class="summary-text">Skor Anda: <strong id="score">0</strong> dari 50</p>
+            <div class="score-details">
+                <span class="correct-count"><i class="fas fa-check-circle"></i> Benar: <strong id="correct-answers">0</strong></span>
+                <span class="incorrect-count"><i class="fas fa-times-circle"></i> Salah: <strong id="incorrect-answers">0</strong></span>
+                <span class="unanswered-count"><i class="fas fa-question-circle"></i> Tidak Dijawab: <strong id="unanswered-answers">0</strong></span>
+            </div>
+        </div>
+        <div class="feedback-toggle-btn">
+            <button id="toggle-feedback-btn">Tampilkan Rincian Jawaban</button>
+        </div>
+        <div id="feedback-container" class="feedback-container" style="display:none;">
+            </div>
+        <button id="restart-btn" class="restart-btn"><i class="fas fa-redo"></i> Ulangi Ujian</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
